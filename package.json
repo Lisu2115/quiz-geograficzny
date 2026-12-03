@@ -1,0 +1,19 @@
+{
+  "name": "quiz-geograficzny",
+  "version": "0.1.0",
+  "description": "Aplikacja webowa z quizami geograficznymi (kontynenty, flagi, stolice)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
