@@ -1,0 +1,125 @@
+:root {
+  --color-background: #f3f6fa;
+  --color-surface: #ffffff;
+  --color-text: #1f2933;
+  --color-muted: #616e7c;
+  --color-accent: #2563eb;
+  --color-correct: #16a34a;
+  --color-wrong: #dc2626;
+  --radius: 10px;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 640px;
+  margin: 48px auto;
+  padding: 32px;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgb(0 0 0 / 0.06);
+  text-align: center;
+}
+
+.subtitle,
+.progress {
+  color: var(--color-muted);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+
+.module-list,
+.option-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.module-card {
+  padding: 16px;
+  text-align: left;
+  background: var(--color-surface);
+  border: 2px solid #d9e2ec;
+}
+
+.module-card:hover {
+  border-color: var(--color-accent);
+}
+
+.module-card h2 {
+  margin: 0 0 4px;
+  font-size: 1.2rem;
+}
+
+.module-card p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.option-button {
+  padding: 12px;
+  background: var(--color-surface);
+  border: 2px solid #d9e2ec;
+}
+
+.option-button:not(:disabled):hover {
+  border-color: var(--color-accent);
+}
+
+.option-button:disabled {
+  cursor: default;
+  color: var(--color-text);
+}
+
+.option-button.correct {
+  border-color: var(--color-correct);
+  background: #dcfce7;
+}
+
+.option-button.wrong {
+  border-color: var(--color-wrong);
+  background: #fee2e2;
+}
+
+.question-image {
+  max-width: 240px;
+  border: 1px solid #d9e2ec;
+}
+
+.feedback {
+  min-height: 1.5em;
+  font-weight: 600;
+}
+
+.next-button,
+.restart-button,
+.menu-button {
+  padding: 10px 24px;
+  border: none;
+  color: #fff;
+  background: var(--color-accent);
+}
+
+.menu-button {
+  background: var(--color-muted);
+}
+
+.result-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.score {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
